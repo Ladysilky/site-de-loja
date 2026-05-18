@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biscuit Pop - Chibis & Funko Pops Personalizados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+    <a href="https://wa.me." class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 32 32" class="whatsapp-icon">
+            <path d="M16 2a13 13 0 0 0-11.3 19.4L3 29l7.8-2A13 13 0 1 0 16 2zm0 24a11 11 0 0 1-5.6-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4A11 11 0 1 1 16 26z" fill="#fff"/>
+            <path d="M12.3 9.5a1.5 1.5 0 0 0-1 .4c-.4.4-.8.9-.8 2s.8 2.2 1 2.4a5 5 0 0 0 2.2 2.8 11.2 11.2 0 0 0 2.4 1c.7.3 1.3.3 1.7.2a2.3 2.3 0 0 0 1.5-1.1c.2-.5.2-1 0-1.2l-1-1a3 3 0 0 0-.7-.5c-.3-.2-.5 0-.7.2l-.4.5c-.2.2-.4.2-.7.1a4.5 4.5 0 0 1-1.6-1 5 5 0 0 1-1-1.3c-.2-.4 0-.6.1-.7l.4-.4.3-.4c.1-.2.1-.4 0-.6l-1-2.4c-.2-.5-.5-.5-.7-.5z" fill="#fff"/>
+        </svg>
+    </a>
+
+    <header>
+        <div class="logo">Biscuit<span>Pop</span></div>
+        <nav>
+            <a href="#">Início</a>
+            <a href="#">Nossos Modelos</a>
+            <a href="#orcamento">Orçamento</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Seus personagens favoritos em biscuit!</h1>
+                <p>Colecionáveis totalmente personalizados estilo Funko Pop e Chibi. Transforme você mesmo, um amigo ou seu personagem geek favorito em arte.</p>
+                <a href="#orcamento" class="btn">Fazer Encomenda</a>
+            </div>
+            <div class="hero-image">
+                <div class="biscuit-art-placeholder"></div>
+            </div>
+        </section>
+
+        <section class="features">
+            <h2>Nossos Modelos</h2>
+            <div class="grid">
+                <div class="card">
+                    <div class="icon-box">🎨</div>
+                    <h3>Estilo Funko Pop</h3>
+                    <p>Modelados com a famosa cabeça quadrada, olhos marcantes e a pose clássica que todo colecionador ama.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box">✨</div>
+                    <h3>Estilo Chibi</h3>
+                    <p>Miniaturas fofas com proporções cabeçudinhas, traços delicados e alta expressividade nos detalhes.</p>
+                </div>
+                <div class="card">
+                    <div class="icon-box">📦</div>
+                    <h3>100% Personalizado</h3>
+                    <p>Você escolhe a roupa, o cabelo, os acessórios e a pose. Um item único feito exclusivamente para você.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DE ORÇAMENTO -->
+        <section id="orcamento" class="form-section">
+            <div class="form-container">
+                <h2>Peça seu Orçamento</h2>
+                <p>Preencha os detalhes abaixo para criarmos o seu colecionável exclusivo.</p>
+                
+                <form action="#" method="POST">
+                    <div class="form-group">
+                        <label for="nome">Seu Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="estilo">Estilo do Biscuit</label>
+                        <select id="estilo" name="estilo" required>
+                            <option value="" disabled selected>Escolha uma opção</option>
+                            <option value="funko">Estilo Funko Pop (Cabeça Quadrada)</option>
+                            <option value="chibi">Estilo Chibi (Fofinho/Arredondado)</option>
+                            <option value="outro">Outro / Chaveiro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="detalhes">Detalhes da Personalização</label>
+                        <textarea id="detalhes" name="detalhes" rows="5" placeholder="Descreva roupas, acessórios, pose e características marcantes do personagem..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn form-btn">Enviar Pedido</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BiscuitPop. Feito com amor para colecionadores.</p>
+    </footer>
+
+</body>
+</html>
